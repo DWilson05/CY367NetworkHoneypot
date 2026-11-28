@@ -1,0 +1,19 @@
+# Replace the interface name with the protected VM's lab adapter.
+interface = "enp0s8"
+subnet = "192.168.56.0/24"
+
+# Configure these addresses on the protected VM before running live.
+addresses = ["192.168.56.10", "192.168.56.11", "192.168.56.12"]
+ports = [8001, 8002, 8003]
+banner = "Lab diagnostic service\r\n"
+
+# Example trusted IP. Keep the demo client untrusted to exercise blocking.
+# Entries can be IPv4 addresses or CIDR networks.
+allowlist = ["192.168.56.30"]
+
+window_seconds = 10
+distinct_tcp_ports = 3
+repeated_tcp_attempts = 6
+repeated_pings = 6
+sweep_destinations = 3
+block_seconds = 60
