@@ -1,0 +1,2 @@
+{"timestamp": "2026-11-29T00:09:42.775+00:00", "event": "error", "detail": "IPv4 addresses missing on enp0s8: 192.168.56.10, 192.168.56.11, 192.168.56.12", "suspicious": true}
+{"timestamp": "2026-11-29T00:09:42.775+00:00", "event": "status", "action": "run_finished", "detail": "Live dry run"}

@@ -1,5 +1,5 @@
 # Replace the interface name with the protected VM's lab adapter.
-interface = "enp0s8"
+interface = "enp0s3"
 subnet = "192.168.56.0/24"
 
 # Configure these addresses on the protected VM before running live.

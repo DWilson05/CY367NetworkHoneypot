@@ -1,0 +1,6 @@
+{"timestamp": "2026-11-29T00:14:15.265+00:00", "event": "firewall", "action": "table_installed", "detail": "cy367_d6a627fe1950"}
+{"timestamp": "2026-11-29T00:14:15.266+00:00", "event": "status", "action": "listening", "detail": "enp0s3 \u00b7 192.168.56.10, 192.168.56.11, 192.168.56.12 \u00b7 TCP (8001, 8002, 8003)"}
+{"timestamp": "2026-11-29T00:18:09.158+00:00", "event": "capture", "action": "capture_socket_drops", "count": 0, "suspicious": false}
+{"timestamp": "2026-11-29T00:18:09.178+00:00", "event": "firewall", "action": "drops_confirmed", "count": 0}
+{"timestamp": "2026-11-29T00:18:09.178+00:00", "event": "firewall", "action": "table_removed", "detail": "cy367_d6a627fe1950"}
+{"timestamp": "2026-11-29T00:18:09.178+00:00", "event": "status", "action": "run_finished", "detail": "Live enforcement"}

@@ -1,0 +1,12 @@
+{"timestamp": "2026-11-29T00:31:52.063+00:00", "event": "status", "action": "listening", "detail": "enp0s3 \u00b7 192.168.56.10, 192.168.56.11, 192.168.56.12 \u00b7 TCP (8001, 8002, 8003)"}
+{"timestamp": "2026-11-29T00:32:55.613+00:00", "event": "icmp_echo", "source": "192.168.56.20", "destination": "192.168.56.10", "protocol": "ICMP", "suspicious": false, "retransmission": false}
+{"timestamp": "2026-11-29T00:32:56.781+00:00", "event": "icmp_echo", "source": "192.168.56.20", "destination": "192.168.56.10", "protocol": "ICMP", "suspicious": false, "retransmission": false}
+{"timestamp": "2026-11-29T00:32:57.790+00:00", "event": "icmp_echo", "source": "192.168.56.20", "destination": "192.168.56.10", "protocol": "ICMP", "suspicious": false, "retransmission": false}
+{"timestamp": "2026-11-29T00:33:03.495+00:00", "event": "icmp_echo", "source": "192.168.56.20", "destination": "192.168.56.12", "protocol": "ICMP", "suspicious": false, "retransmission": false}
+{"timestamp": "2026-11-29T00:33:04.864+00:00", "event": "icmp_echo", "source": "192.168.56.20", "destination": "192.168.56.12", "protocol": "ICMP", "suspicious": false, "retransmission": false}
+{"timestamp": "2026-11-29T00:33:05.985+00:00", "event": "icmp_echo", "source": "192.168.56.20", "destination": "192.168.56.12", "protocol": "ICMP", "suspicious": false, "retransmission": false}
+{"timestamp": "2026-11-29T00:33:08.002+00:00", "event": "icmp_echo", "source": "192.168.56.20", "destination": "192.168.56.11", "protocol": "ICMP", "suspicious": false, "retransmission": false}
+{"timestamp": "2026-11-29T00:33:09.116+00:00", "event": "icmp_echo", "source": "192.168.56.20", "destination": "192.168.56.11", "protocol": "ICMP", "suspicious": false, "retransmission": false}
+{"timestamp": "2026-11-29T00:33:10.117+00:00", "event": "icmp_echo", "source": "192.168.56.20", "destination": "192.168.56.11", "protocol": "ICMP", "suspicious": false, "retransmission": false}
+{"timestamp": "2026-11-29T00:34:00.746+00:00", "event": "capture", "action": "capture_socket_drops", "count": 0, "suspicious": false}
+{"timestamp": "2026-11-29T00:34:00.752+00:00", "event": "status", "action": "run_finished", "detail": "Live dry run"}

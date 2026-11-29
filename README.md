@@ -1,27 +1,17 @@
-# CY-367 Python honeypot
+# CY-367 Honeypot lab
 
 Damon Wilson · Network Security final
 
 The honeypot listens on unused TCP ports, records incoming TCP connection attempts and ICMP echo requests, and flags probing in a rolling window. Live enforcement temporarily blocks flagged IPv4 sources on the lab interface. A browser-readable report is generated on shutdown.
 
-## Run the demo
-
-Use Python 3.11 or later. The synthetic demo uses the Python standard library and runs without administrator access or a network connection.
-
-```bash
-python3 honeypot.py --demo
-```
-
-On Windows, use `py -3 honeypot.py --demo`. The demo ends on its own, prints the paths to the HTML report and JSON Lines log, and saves them in `runs/`. Open the HTML report in your browser to see three proposed blocks.
-
 ## Set up the two-VM lab
 
-Connect both VirtualBox VM lab adapters to the same **Internal Network**, for example `cy367-lab`. On the protected Linux VM, use `ip -br -4 addr` to find the lab interface. The example uses `enp0s8`.
+Connect both VirtualBox VM lab adapters to the same **Internal Network**, for example `cy367-lab`. On the protected Linux VM, use `ip -br -4 addr` to find the lab interface. The examples use `enp0s8`; replace it with the interface name shown on your VM if different.
 
 | Machine | Example IPv4 addresses | Role |
 | --- | --- | --- |
 | Protected VM | `192.168.56.10/24`, `192.168.56.11/24`, `192.168.56.12/24` | Honeypot, capture and firewall |
-| Test VM | `192.168.56.20/24` | Independent lab client |
+| Lab client VM | `192.168.56.20/24` | Independent lab client |
 
 Assign any missing addresses to the correct lab adapter. These commands set the example addresses until reboot.
 
@@ -34,7 +24,7 @@ sudo ip addr add 192.168.56.12/24 dev enp0s8
 ```
 
 ```bash
-# Test VM
+# Lab client VM
 sudo ip link set enp0s8 up
 sudo ip addr add 192.168.56.20/24 dev enp0s8
 ```
