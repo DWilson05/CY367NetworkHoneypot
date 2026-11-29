@@ -17,16 +17,16 @@ Assign any missing addresses to the correct lab adapter. These commands set the 
 
 ```bash
 # Protected VM
-sudo ip link set enp0s8 up
-sudo ip addr add 192.168.56.10/24 dev enp0s8
-sudo ip addr add 192.168.56.11/24 dev enp0s8
-sudo ip addr add 192.168.56.12/24 dev enp0s8
+sudo ip link set enp0s3 up
+sudo ip addr add 192.168.56.10/24 dev enp0s3
+sudo ip addr add 192.168.56.11/24 dev enp0s3
+sudo ip addr add 192.168.56.12/24 dev enp0s3
 ```
 
 ```bash
 # Lab client VM
-sudo ip link set enp0s8 up
-sudo ip addr add 192.168.56.20/24 dev enp0s8
+sudo ip link set enp0s3 up
+sudo ip addr add 192.168.56.20/24 dev enp0s3
 ```
 
 On Debian or Ubuntu, install the live program's OS tools on the protected VM with `sudo apt install iproute2 nftables`. Python requires no third-party packages. Edit `config.toml` so the interface, addresses, subnet, and allowlist match your lab. Choose ports that are free on the protected VM.
